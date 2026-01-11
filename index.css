@@ -1,0 +1,69 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e47272;
+}
+
+.container {
+  width: 420px;
+  background: #4c3ab1;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.input-area input[type="text"],
+.input-area input[type="date"] {
+  padding: 8px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-area button {
+  background: green;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.todo-text {
+  font-size: 14px;
+}
+
+.todo-date {
+  font-size: 13px;
+  color: #555;
+  margin-left: 10px;
+}
+
+.delete-btn {
+  background: darkred;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
